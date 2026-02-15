@@ -1,9 +1,9 @@
 ### 📊 Live Server Status
-Last update: `2026-02-13 12:00:02`
+Last update: `2026-02-15 12:00:01`
 
 | Metric | Value |
 | :--- | :--- |
 | **Status** | 🟢 Online |
-| **CPU Load** | 6.1% |
-| **RAM Usage** | 2.2Gi / 7.6Gi |
-| **Disk Usage** | 13G / 460G |
+| **CPU Load** | 6% |
+| **RAM Usage** | 2.5Gi / 7.6Gi |
+| **Disk Usage** | 15G / 460G |
